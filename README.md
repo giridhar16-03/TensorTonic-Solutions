@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Compute Entropy for a Node](https://www.tensortonic.com/problems/entropy-node?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute decision-tree node entropy from class labels using empirical class probabilities and base-two logarithms. |
+| [Implement GELU Activation (Gaussian Error Linear Unit)](https://www.tensortonic.com/problems/gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the exact Gaussian Error Linear Unit activation element-wise with the erf function, with the formula and tests in the browser. |
 | [Compute Gini Impurity for a Split](https://www.tensortonic.com/problems/gini-impurity?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute weighted Gini impurity for a candidate decision-tree split from the class labels on both sides. |
 | [Gradient Clipping (Global Norm)](https://www.tensortonic.com/problems/gradient-clipping?utm_source=github&utm_medium=community&utm_campaign=solutions) | Clip a NumPy gradient array by its global L2 norm while preserving direction when scaling is required. |
 | [Linear Interpolation](https://www.tensortonic.com/problems/linear-interpolation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Interpolate values between known one-dimensional points while handling exact coordinates and valid boundaries. |
